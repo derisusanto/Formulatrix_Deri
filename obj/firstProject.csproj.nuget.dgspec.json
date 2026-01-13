@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\Deri\\Documents\\FormulatixProject\\firstProject\\firstProject.csproj": {}
+    "C:\\Users\\Deri\\Documents\\FormulatixProject\\firstProject\\firstProject.csproj": {}
   },
   "projects": {
-    "c:\\Users\\Deri\\Documents\\FormulatixProject\\firstProject\\firstProject.csproj": {
+    "C:\\Users\\Deri\\Documents\\FormulatixProject\\firstProject\\firstProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\Deri\\Documents\\FormulatixProject\\firstProject\\firstProject.csproj",
+        "projectUniqueName": "C:\\Users\\Deri\\Documents\\FormulatixProject\\firstProject\\firstProject.csproj",
         "projectName": "firstProject",
-        "projectPath": "c:\\Users\\Deri\\Documents\\FormulatixProject\\firstProject\\firstProject.csproj",
+        "projectPath": "C:\\Users\\Deri\\Documents\\FormulatixProject\\firstProject\\firstProject.csproj",
         "packagesPath": "C:\\Users\\Deri\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\Deri\\Documents\\FormulatixProject\\firstProject\\obj\\",
+        "outputPath": "C:\\Users\\Deri\\Documents\\FormulatixProject\\firstProject\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Deri\\AppData\\Roaming\\NuGet\\NuGet.Config"
